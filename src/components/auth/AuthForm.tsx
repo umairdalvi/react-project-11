@@ -227,6 +227,12 @@ export const AuthForm = ({ type = 'login' }: AuthFormProps) => {
                         )}
                     </p>
                 </form>
+
+                <div className='text-muted-foreground mt-4 text-[12px]'>
+                    <p>Demo Account:</p>
+                    <p>email: user@demo.com</p>
+                    <p>password: abcd1234</p>
+                </div>
             </CardContent>
         </Card>
     );
