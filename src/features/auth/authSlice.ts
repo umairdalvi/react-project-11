@@ -43,6 +43,7 @@ const getErrorMsg = (errCode: string) => {
         case "auth/invalid-credential": return "Invalid email or password"
         case "auth/too-many-requests": return "Too many requests. Wait a few minutes before trying again."
         case "auth/invalid-email": return "Invalid Email"
+        case "auth/email-already-in-use": return "Email already in use"
         default: return "Something went wrong"
     }
 }
